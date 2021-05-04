@@ -5,7 +5,7 @@
 
 ### 목차
 
-#### 0. [Home](https://github.com/chanj99/OSSL8.wiki.git)
+#### 0. [Home](https://github.com/chanj99/OSSL8/wiki)
 
 #### 1. 서비스
 - [서비스 상세](https://github.com/chanj99/OSSL8/wiki/서비스-상세.asciidoc)
